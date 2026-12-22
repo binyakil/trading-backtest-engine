@@ -1,0 +1,6 @@
+ccxt
+pandas>=2.0,<3  # pandas 3 changes string/bool handling and alters the signals
+ta
+python-dotenv
+python-telegram-bot
+numpy

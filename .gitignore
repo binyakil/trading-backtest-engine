@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+*.pem
+
+# Generated output
+outputs/
+runs/
+*.log
+current_run.txt
+uploaded_data.csv
+*.csv
+!backtest/tests/fixtures/**/*.csv
+!docs/data/*.csv
+
+# OS
+.DS_Store
