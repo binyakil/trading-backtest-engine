@@ -81,4 +81,4 @@ Research code. The strategy has no demonstrated edge, and nothing here is financ
 
 ## License
 
-MIT
+All rights reserved. You're welcome to read the code and run it to evaluate my work. Anything else needs my permission, see [LICENSE](LICENSE). The indicator files build on public TradingView scripts by Mihkel00 and InSilico and are excluded from this.
