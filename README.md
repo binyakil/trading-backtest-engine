@@ -1,6 +1,6 @@
 # trading-backtest-engine
 
-A parameter-sweep backtester for a crypto trading bot, and the story of how a regression test against the bot's own paper-trading log showed that the backtest's edge was a look-ahead bug.
+A parameter-sweep backtester for a crypto trading bot, and the story of how a comparison with the bot's own paper-trading log showed that the backtest's edge was a look-ahead bug.
 
 ![Cumulative R: backtest with the old fill rule vs next-bar fills vs the paper bot](docs/img/equity.png)
 
